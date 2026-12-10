@@ -4,7 +4,7 @@
 
 Source code and content for [garylikai.github.io](https://garylikai.github.io), the personal academic website of Kai Li.
 
-The site presents my research, publications, teaching and mentoring, academic history, reading notes, and selected personal material. It also provides current PDF copies of my curriculum vitae and industry resume.
+The site presents my research, publications, teaching and mentoring, academic history, reading notes, and selected personal material. It also provides current PDF copies of my curriculum vitae and industry résumé.
 
 ## Technology
 
@@ -16,22 +16,29 @@ The site presents my research, publications, teaching and mentoring, academic hi
 
 ## Site structure
 
-- `index.md` — homepage
-- `_pages/` — About, Research, Teaching & Mentoring, Reading & Resources, personal notes, and academic-record pages
-- `_pages/grad/` — graduate-course and independent-study records
-- `_pages/undergrad/` — undergraduate-course and academic-credit records
-- `_data/navigation.yml` — primary navigation
-- `_data/ui-text.yml` — theme interface text
-- `_config.yml` — site metadata, remote-theme settings, search, analytics, and author information
-- `_includes/head/custom.html` — page-specific mathematical typesetting support
-- `assets/css/main.scss` — site-specific visual adjustments layered over Minimal Mistakes
-- `images/` — optimized website images
-- `cv.pdf` and `resume.pdf` — downloadable career documents
-- `.github/workflows/check-site.yml` — automated build and internal-link checks
+| Path | Purpose |
+| --- | --- |
+| `index.md` | Homepage. |
+| `_pages/` | About, Research, Teaching & Mentoring, Reading & Resources, personal material, and academic records. |
+| `_pages/grad/` | Graduate coursework, independent-study records, and selected course syllabi. |
+| `_pages/undergrad/` | Undergraduate coursework and academic-credit records. |
+| `_data/navigation.yml` | Primary navigation. |
+| `_data/ui-text.yml` | Theme interface text. |
+| `_config.yml` | Site metadata, remote-theme settings, search, analytics, and author information. |
+| `_includes/head/custom.html` | Favicon and web manifest links, browser theme color, and conditional MathJax loading. |
+| `assets/css/main.scss` | Site-specific visual adjustments layered over Minimal Mistakes. |
+| `assets/favicon/` | PNG and SVG icons for browser tabs, Apple touch icons, and Android devices. |
+| `images/` | Portrait, photographs, and social-sharing image assets. |
+| `favicon.ico` | Icon at the site root for browsers that request the conventional favicon URL. |
+| `site.webmanifest` | Website identity, display preferences, theme colors, and icon references. |
+| `cv.pdf`, `resume.pdf` | Downloadable career documents. |
+| `google05cc6331b7649e10.html`, `baidu_verify_code-zJSaFfyfVI.html` | Search engine ownership verification files. |
+| `Gemfile` | Ruby dependencies for building and checking the site. |
+| `.github/workflows/check-site.yml` | Automated Jekyll build and internal-link checks. |
 
 ## Local preview
 
-Ruby and Bundler are required for a local build.
+Ruby and Bundler are required for a local build. The automated checks use Ruby 3.3.
 
 ```bash
 bundle install
@@ -45,18 +52,27 @@ The local site is then available at `http://localhost:4000`. Restart the Jekyll 
 Changes pushed to the `master` branch trigger two GitHub workflows:
 
 1. GitHub Pages builds and deploys the website.
-2. The repository's `Check website` workflow builds the site and uses HTMLProofer to validate generated internal links.
+2. The repository's `Check website` workflow builds the site and uses HTMLProofer to validate internal links.
+
+To run the same checks locally:
+
+```bash
+bundle exec jekyll build --trace
+bundle exec htmlproofer ./_site --disable-external
+```
 
 ## Routine maintenance
 
 - Replace `cv.pdf` and `resume.pdf` without changing their filenames so existing links remain valid.
-- Give every Markdown page a title, permalink, description, layout, and `author_profile` setting in its YAML front matter.
+- Keep page permalinks stable. Give every Markdown page a title, permalink, description, layout, and `author_profile` setting in its YAML front matter.
 - Use `math: true` only on pages that require mathematical typesetting.
-- Keep photographs in web-friendly formats and provide descriptive alternative text.
+- Keep photographs and social-sharing assets in `images/`. Use web-friendly formats and meaningful alternative text where appropriate.
+- Store PNG and SVG favicon variants in `assets/favicon/`. If an icon is renamed or relocated, update its references in `_includes/head/custom.html` and `site.webmanifest` as appropriate.
+- Keep `favicon.ico`, `site.webmanifest`, and the search engine verification files at their existing root URLs.
 - Review the live site and the automated checks after significant content or dependency changes.
 
 ## Attribution and rights
 
 Minimal Mistakes is created by Michael Rose and distributed under the MIT License. See [`LICENSE`](LICENSE) for the retained theme license and attribution.
 
-Unless otherwise stated, the website's original text, photographs, curriculum vitae, resume, and other personal materials are copyright Kai Li and are not licensed for reuse under the theme's MIT License.
+Unless otherwise stated, the website's original text, photographs, curriculum vitae, résumé, and other personal materials are copyright Kai Li and are not licensed for reuse under the theme's MIT License.

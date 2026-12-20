@@ -23,21 +23,23 @@ This website is both my academic home and a small personal archive: a place for 
 
 ### Learning to double and split in blackjack
 
-What changes when a blackjack player can do more than hit or stand? I am a co-first author and a corresponding author of an *AI* article on how six reinforcement learning algorithms use the options to double and split.
+What changes when a blackjack player can do more than hit or stand? In *AI*, my coauthors and I compared how six reinforcement learning algorithms and basic strategy use the options to double and split.
 
 [Read the article](https://doi.org/10.3390/ai7120541) · [View the code and data](https://github.com/Garylikai/blackjack)
 
 ### Cumulative tic-tac-toe
 
-I am the first author of a peer-reviewed *Stats* article combining combinatorial game theory with temporal-difference reinforcement learning.
+What if the first three in a row didn’t end the game? In *Stats*, Wei Zhu and I show that optimal play still leads to a draw when players score every line they complete on a $$3 \times 3$$ board.
 
 [Read the article](https://doi.org/10.3390/stats9020028) · [View the official implementation](https://github.com/Garylikai/cumulative-tictactoe)
 
 ### RL-QESA
 
-I am a co-first author of an AI for Math Workshop at ICML 2025 paper on reinforcement-learning-guided temperature control for simulated annealing.
+When should a simulated annealing algorithm lower its temperature? In our paper at the 2nd AI for Math Workshop at ICML 2025, we used reinforcement learning to make that decision.
 
 [Read the OpenReview paper](https://openreview.net/forum?id=4eAAIIBt3Q) · [View the publication page](https://github.com/Garylikai/rl-qesa)
+
+[See all publications and authorship details](/research/#publications)
 
 ## Teaching
 

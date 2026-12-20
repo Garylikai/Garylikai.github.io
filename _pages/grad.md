@@ -11,7 +11,7 @@ description: "A personal record of Kai Li's graduate coursework and independent 
 
 This page is a personal learning record rather than an official transcript. I keep it because these courses, independent studies, and teaching experiences mark the path that helped me grow into a statistics researcher and educator.
 
-At Stony Brook University, I earned an M.S. in Applied Mathematics and Statistics and advanced graduate certificates in Operations Research and Data & Computational Science. I am now a Ph.D. candidate in Applied Mathematics and Statistics on the Statistics Track.
+At Stony Brook University, I earned an M.S. in Applied Mathematics and Statistics and advanced graduate certificates in Operations Research and Data and Computational Science. I am now a Ph.D. candidate in Applied Mathematics and Statistics on the Statistics Track.
 
 Course descriptions and learning outcomes are retained as part of this personal record, with minor corrections to grammar, spelling, and notation.
 
@@ -34,7 +34,7 @@ Course descriptions and learning outcomes are retained as part of this personal 
 - [AMS 573: Categorical Data Analysis](/grad/ams573/)
 - [AMS 578: Regression Theory](/grad/ams578/)
 - [AMS 580: Statistical Learning](/grad/ams580/)
-- [AMS 582: Design and Analysis of Experiments](/grad/ams582/)
+- [AMS 582: Design of Experiments](/grad/ams582/)
 - [AMS 586: Time Series](/grad/ams586/)
 - [AMS 595: Fundamentals of Computing](/grad/ams595/)
 - [AMS 597: Statistical Computing](/grad/ams597/)
@@ -42,7 +42,7 @@ Course descriptions and learning outcomes are retained as part of this personal 
 
 ### Computer science
 
-- [CSE 519: Data Science](/grad/cse519/)
+- [CSE 519: Data Science Fundamentals](/grad/cse519/)
 
 ### Economics
 

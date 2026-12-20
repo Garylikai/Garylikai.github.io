@@ -14,14 +14,14 @@ Teaching is an important part of my academic life. I enjoy helping students move
 - [AMS 394: Statistical Laboratory](/grad/ams394/) — Fall 2022 and Fall 2023
 - [AMS 412: Mathematical Statistics](/grad/ams412/) — Spring 2023, Spring 2024, and Spring 2025
 
-Across these five undergraduate sections, I taught 240 students.
+The five undergraduate sections I taught had a total of 240 enrollments.
 
 ## Teaching assistant
 
 - [AMS 586: Time Series](/grad/ams586/) — Fall 2024, Fall 2025, and Fall 2026
 - [AMS 580: Statistical Learning](/grad/ams580/) — Spring 2026
 
-Across these four graduate sections, I supported 80 students.
+The four graduate sections I supported had a total of 80 enrollments.
 
 ## Teaching approach
 
@@ -31,7 +31,7 @@ I aim to make rigorous material approachable without flattening it. In statistic
 
 In summer 2026, I served as a graduate student research mentor in the Simons Summer Research Program at Stony Brook University. I supervised Jack Lu’s project, *Independent Spatial and Temporal Evidence for Temperature-Mediated Marine Range Shifts*, and provided guidance on study design, statistical modeling, robustness checks, interpretation, scientific writing, visualization, and poster preparation.
 
-This work belongs here as a mentoring experience rather than as one of my GitHub repositories. The final poster was authored by Jack Lu, Kai Li, and Wei Zhu.
+**Poster authors:** Jack Lu, Kai Li, and Wei Zhu.
 
 ## Teaching recognition
 

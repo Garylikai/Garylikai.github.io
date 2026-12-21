@@ -12,7 +12,9 @@ Hello, and welcome to my website.
 
 I am a Ph.D. candidate in Applied Mathematics and Statistics on the Statistics Track at Stony Brook University, with an expected graduation date of May 2027. My research interests include reinforcement learning, statistical modeling, simulation, and sequential decision-making.
 
-I earned my M.S. in Applied Mathematics and Statistics at Stony Brook in December 2022, completing the requirements for both the Statistics and Operations Research tracks. I also earned advanced graduate certificates in Operations Research and Data and Computational Science. My undergraduate degree is a B.S. in Mathematics on the Theoretical Track from The Ohio State University, with minors in Computer Information Science and Economics.
+I earned my M.S. in Applied Mathematics and Statistics at Stony Brook in May 2022 through the Statistics track. That same month, I earned an advanced graduate certificate in Data and Computational Science. In December 2022, I completed the requirements for the Operations Research track and earned an advanced graduate certificate in Operations Research.
+
+My undergraduate degree is a B.S. in Mathematics on the Theoretical Track from The Ohio State University, with minors in Computer Information Science and Economics.
 
 I enjoy work that connects mathematical reasoning, statistical evidence, and computation. I also think of myself as a “forever student”: someone who likes learning new ideas, returning to old ones with a better perspective, and noticing connections across fields.
 
